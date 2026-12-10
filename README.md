@@ -145,3 +145,4 @@ Note: The item database is sourced from the actual game. Pull requests that chan
 ---
 
 [Bahasa Indonesia](README.id.md)
+Test deploy
